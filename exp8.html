@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator</title>
+  <style>
+    body {
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+      margin: 0;
+    }
+
+    .calculator {
+      background-color: #333;
+      padding: 20px;
+      border-radius: 10px;
+      width: 320px;
+    }
+
+    #display {
+      width: 100%;
+      font-size: 28px;
+      padding: 12px;
+      margin-bottom: 12px;
+      background-color: #222;
+      color: white;
+      text-align: right;
+      border: none;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    button {
+      padding: 18px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: #555;
+      color: white;
+    }
+
+    button:hover {
+      background-color: #888;
+    }
+
+    .operator {
+      background-color: #ff9500;
+    }
+
+    .operator:hover {
+      background-color: #ffb143;
+    }
+
+    .clear {
+      background-color: #ff3b30;
+    }
+
+    .clear:hover {
+      background-color: #ff6b63;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+
+    <input type="text" id="display" readonly placeholder="0">
+
+    <div class="buttons">
+
+      <!-- Row 1 -->
+      <button class="clear" onclick="clearDisplay()">C</button>
+      <button onclick="appendNumber('(')">(</button>
+      <button onclick="appendNumber(')')">)</button>
+      <button class="operator" onclick="appendNumber('/')">&#247;</button>
+
+      <!-- Row 2 -->
+      <button onclick="appendNumber('7')">7</button>
+      <button onclick="appendNumber('8')">8</button>
+      <button onclick="appendNumber('9')">9</button>
+      <button class="operator" onclick="appendNumber('*')">&#215;</button>
+
+      <!-- Row 3 -->
+      <button onclick="appendNumber('4')">4</button>
+      <button onclick="appendNumber('5')">5</button>
+      <button onclick="appendNumber('6')">6</button>
+      <button class="operator" onclick="appendNumber('-')">-</button>
+
+      <!-- Row 4 -->
+      <button onclick="appendNumber('1')">1</button>
+      <button onclick="appendNumber('2')">2</button>
+      <button onclick="appendNumber('3')">3</button>
+      <button class="operator" onclick="appendNumber('+')">+</button>
+
+      <!-- Row 5 -->
+      <button onclick="appendNumber('0')">0</button>
+      <button onclick="appendNumber('.')">.</button>
+      <button onclick="deleteLast()">&#9003;</button>
+      <button class="operator" onclick="calculate()">=</button>
+
+    </div>
+  </div>
+
+  <script>
+    let expression = "";
+    let calculated = false;
+
+    function appendNumber(value) {
+      if (calculated && !isNaN(value)) {
+        expression = "";
+      }
+      calculated = false;
+      expression += value;
+      document.getElementById("display").value = expression;
+    }
+
+    function clearDisplay() {
+      expression = "";
+      document.getElementById("display").value = "";
+    }
+
+    function deleteLast() {
+      expression = expression.slice(0, -1);
+      document.getElementById("display").value = expression;
+    }
+
+    function calculate() {
+      if (expression == "") return;
+      try {
+        var result = eval(expression);
+        document.getElementById("display").value = result;
+        expression = String(result);
+        calculated = true;
+      } catch(e) {
+        document.getElementById("display").value = "Error";
+        expression = "";
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+    <center>
+        <img src="" alt="AIT logo">
+        <h1>Army Institute of Technology</h1>
+        <h3>Dighi Hills , 411015</h3>
+        <p>website: <a href="Www.aitpune.edu">aitpune</a></p>
+        <hr>
+        <h2>Student Registeration Form </h2>
+        <hr>
+    </center>
+    <br>
+    <center>
+        <table border="1" cellspacing = "0" cellpadding="6" width="80%" >
+            <tr>
+                <th>Personal details</th>
+            </tr>
+            <tr>
+                <td align="center"><label for="fname"><b>Full Name: </b></label></td>
+                <td align="center">
+                    <input type="text" id="fname" name="fullname" placeholder="Enter your name" size =30 ired>
+                </td>
+            </tr>
+            <tr>
+                <td align="center"><label for="email"><b>Email: </b></label></td>
+                <td align="center">
+                    <input type="email" id="email" name="mail" placeholder="Enter Email" required size="30">
+                </td>
+            </tr>
+            <tr>
+                <td align="center"><label for="gender"><b>gender: </b></label></td>
+                <td align="center"><input type="radio" id="gender" name="gender" value="Male">Male
+                    <input type="radio" id="gender" name="gender" value="female" size="30">Female
+                    <input type ="radio" id="gender" name="gender" value="other" >Other
+                </td>
+            </tr>
+            <tr>
+                <td align ="center">
+                    <label for="date"><b>Date: </b></label>
+                </td>
+                <td align="center">
+                    <input type="date" id="date " name="date">
+                </td>
+            </tr>
+             <tr>
+          <td><label for="dept"><b>Department:</b></label></td>
+          <td>
+            <select id="dept" name="department">
+              <option value="">-- Select Department --</option>
+              <option value="comps">Computer Engineering</option>
+              <option value="it">Information Technology</option>
+              <option value="entc">Electronics & Telecom</option>
+              <option value="mech">Mechanical Engineering</option>
+            </select>
+          </td>
+        </tr>
+        </table>
+    </center>
+</body>
+</html>

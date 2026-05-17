@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Form Validation</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      .container {
+        width: 600px;
+        margin: auto;
+      }
+
+      label {
+        font-weight: bold;
+      }
+
+      input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #000;
+      }
+
+      button {
+        padding: 10px 20px;
+        margin-right: 10px;
+      }
+
+      @media print {
+        button {
+          display: none;
+        }
+      }
+    </style>
+
+    <script>
+      function validateForm() {
+        var name = document.getElementById("name").value;
+        var email = document.getElementById("email").value;
+        var phone = document.getElementById("phone").value;
+
+        if (name == "") {
+          alert("Name cannot be empty");
+          return false;
+        }
+
+        var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+          alert("Enter valid email address");
+          return false;
+        }
+
+        var phonePattern = /^[0-9]{10}$/;
+        if (!phonePattern.test(phone)) {
+          alert("Enter valid 10 digit phone number");
+          return false;
+        }
+
+        alert("Form submitted successfully!");
+        return true;
+      }
+    </script>
+  </head>
+  <body>
+
+    <h2>Form Validation Example</h2>
+    <div class="container">
+      <form onsubmit="return validateForm()">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="text" id="email" placeholder="Enter your email">
+
+        <label>Phone Number</label>
+        <input type="text" id="phone" placeholder="Enter 10 digit phone number">
+
+        <button type="submit">Submit</button>
+        <button type="button" onclick="window.print()">Print</button>
+      </form>
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Change Shape and Color</title>
+  </head>
+  <body>
+
+    <div id="box" style="width: 150px; height: 150px; background-color: #003366; border-radius: 0px;"></div>
+
+    <br>
+
+    <button onclick="changeColor('red')">Red</button>
+    <button onclick="changeColor('green')">Green</button>
+    <button onclick="changeColor('orange')">Orange</button>
+    <button onclick="changeColor('purple')">Purple</button>
+
+    <br><br>
+
+    <button onclick="changeShape('square')">Square</button>
+    <button onclick="changeShape('circle')">Circle</button>
+    <button onclick="changeShape('rectangle')">Rectangle</button>
+
+    <script>
+      function changeColor(color) {
+        document.getElementById("box").style.backgroundColor = color;
+      }
+
+      function changeShape(shape) {
+        var box = document.getElementById("box");
+        if (shape == "circle") {
+          box.style.borderRadius = "50%";
+          box.style.width = "150px";
+          box.style.height = "150px";
+        } else if (shape == "square") {
+          box.style.borderRadius = "0px";
+          box.style.width = "150px";
+          box.style.height = "150px";
+        } else if (shape == "rectangle") {
+          box.style.borderRadius = "0px";
+          box.style.width = "250px";
+          box.style.height = "120px";
+        }
+      }
+    </script>
+
+  </body>
+</html>

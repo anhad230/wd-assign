@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #e0dbdb;
+        }
+        h1{
+            color:rgb(19, 140, 167);
+            text-align:center;
+
+        }
+        #box{
+            width:100px;
+            height:100px;
+            border-radius:10%;
+            background-color: #43b6cf;
+            
+
+        }
+        button{
+            margin:20px;
+        
+        }
+        .container{
+            display: flex;
+
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Color and shape change</h1>
+    <br>
+    <hr>
+    <div id="box"></div>
+    <div class="container">
+        <button onclick="changeColor('red')">red</button>
+        <button onclick="changeColor('blue')">blue</button>
+        <button onclick="changeColor('Yellow')">Yellow</button>
+    </div>
+      <div class="container">
+        <button onclick="changeshape('circle')">Circle</button>
+        <button onclick="changeshape('rectangle')">rectangle</button>
+        <button onclick="changeshape('square')">Square</button>
+    </div>
+    
+
+    <script>
+        function changeColor(color){
+            document.getElementById("box").style.backgroundColor= color;
+        }
+
+        function changeshape(shape){
+            var box=document.getElementById("box");
+
+            if(shape=="circle"){
+                box.style.height="100px";
+                box.style.width="100px";
+                box.style.borderRadius="100%";
+            }
+            else if(shape=="rectangle"){
+                box.style.height="100px";
+                box.style.width="200px";
+                box.style.borderRadius="0%"
+            }
+            else if(shape=="square"){
+                box.style.height="100px";
+                box.style.width="100px";
+                box.style.borderRadius="0%"
+            }
+        }
+    </script>
+</body>
+</html>

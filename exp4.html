@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Result Sheet - Army Institute of Technology</title>
+
+    <!-- EXTERNAL CSS - saved as style.css in same folder -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!-- INTERNAL CSS -->
+    <style>
+      body {
+        background-color: #f0f0f0;
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+
+      h1 {
+        color: #003366;
+        text-align: center;
+      }
+
+      h3 {
+        color: #555555;
+        text-align: center;
+      }
+
+      p {
+        text-align: center;
+      }
+
+      a {
+        color: #003366;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .outer-table {
+        border-collapse: collapse;
+        width: 70%;
+        background-color: white;
+      }
+
+      .outer-table td {
+        padding: 12px;
+        border: 1px solid #aaaaaa;
+      }
+
+      .outer-table th {
+        padding: 12px;
+        border: 1px solid #aaaaaa;
+      }
+
+      .header-row {
+        background-color: #003366;
+        color: white;
+        text-align: center;
+      }
+
+      .inner-table {
+        border-collapse: collapse;
+        width: 100%;
+        background-color: #f9f9f9;
+      }
+
+      .inner-table th {
+        background-color: #cce0ff;
+        color: #003366;
+        padding: 8px;
+        border: 1px solid #aaaaaa;
+      }
+
+      .inner-table td {
+        padding: 8px;
+        text-align: center;
+        border: 1px solid #aaaaaa;
+      }
+
+      .total-row {
+        background-color: #eaf4e8;
+        font-weight: bold;
+      }
+
+      .footer {
+        font-size: 12px;
+        color: #777777;
+        text-align: center;
+      }
+    </style>
+
+  </head>
+  <body>
+
+    <!-- College Header with logo on left, name on right -->
+    <table border="0" cellpadding="10" width="80%" style="margin: auto;">
+      <tr>
+        <td width="120" align="center">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/thumb/7/7e/Army_Institute_of_Technology_logo.png/200px-Army_Institute_of_Technology_logo.png"
+            alt="AIT Logo"
+            width="100"
+            height="100"
+          >
+        </td>
+        <td align="center">
+          <!-- INLINE CSS on heading -->
+          <h1 style="color: #003366; font-size: 28px; margin-bottom: 4px;">Army Institute of Technology</h1>
+          <h3 style="color: #555; font-weight: normal; margin-top: 0;">Dighi Hills, Alandi Road, Pune - 411015</h3>
+          <p>Website:
+            <a href="https://www.aitpune.com" target="_blank" title="Visit AIT Official Website">
+              www.aitpune.com
+            </a>
+          </p>
+        </td>
+      </tr>
+    </table>
+
+    <!-- INLINE CSS on hr -->
+    <hr style="width: 80%; border: 1px solid #003366;">
+    <center><h2 style="color: #003366;">Student Result Sheet &nbsp;|&nbsp; Semester V &nbsp;|&nbsp; 2024-25</h2></center>
+    <hr style="width: 80%; border: 1px solid #003366;">
+
+    <br>
+
+    <!-- Outer Table - uses INTERNAL CSS class "outer-table" -->
+    <center>
+    <table class="outer-table">
+
+      <!-- Header Row - uses INTERNAL CSS class "header-row" -->
+      <tr class="header-row">
+        <!-- INLINE CSS on th for font size -->
+        <th style="font-size: 16px;">Field</th>
+        <th style="font-size: 16px;">Details</th>
+      </tr>
+
+      <tr>
+        <td><b>Roll No.</b></td>
+        <td>101</td>
+      </tr>
+
+      <tr>
+        <td><b>Student Name</b></td>
+        <!-- INLINE CSS on specific td -->
+        <td style="font-weight: bold; color: #003366;">Rahul Sharma</td>
+      </tr>
+
+      <tr>
+        <td><b>Division</b></td>
+        <td>A</td>
+      </tr>
+
+      <tr>
+        <td><b>Department</b></td>
+        <td>Computer Engineering</td>
+      </tr>
+
+      <!-- Nested Table Row -->
+      <tr>
+        <td><b>Subject-wise Marks</b></td>
+        <td>
+          <!-- Inner Table - uses INTERNAL CSS class "inner-table" -->
+          <table class="inner-table">
+            <tr>
+              <th>Subject</th>
+              <th>Max Marks</th>
+              <th>Marks Obtained</th>
+              <th>Grade</th>
+            </tr>
+            <tr>
+              <td>Data Structures</td>
+              <td>100</td>
+              <td>88</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>Computer Networks</td>
+              <td>100</td>
+              <td>79</td>
+              <td>B+</td>
+            </tr>
+            <tr>
+              <td>Operating Systems</td>
+              <td>100</td>
+              <td>85</td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>DBMS</td>
+              <td>100</td>
+              <td>91</td>
+              <td>A+</td>
+            </tr>
+            <tr>
+              <td>Web Technology</td>
+              <td>100</td>
+              <td>83</td>
+              <td>A</td>
+            </tr>
+            <!-- Total Row - uses INTERNAL CSS class "total-row" -->
+            <tr class="total-row">
+              <td>Total</td>
+              <td>500</td>
+              <td>426</td>
+              <td>--</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <tr>
+        <td><b>Percentage</b></td>
+        <td>85.2%</td>
+      </tr>
+
+      <tr>
+        <td><b>Result</b></td>
+        <!-- INLINE CSS for PASS color -->
+        <td style="color: green; font-weight: bold; font-size: 16px;">PASS</td>
+      </tr>
+
+    </table>
+    </center>
+
+    <br>
+    <hr style="width: 80%; border: 1px solid #aaaaaa;">
+
+    <!-- Footer - uses INTERNAL CSS class "footer" -->
+    <p class="footer">
+      <i>This is a computer-generated result sheet.</i><br>
+      For queries visit
+      <a href="https://www.aitpune.com" target="_blank">www.aitpune.com</a>
+      or contact the examination department.<br><br>
+      &#169; 2025 Army Institute of Technology, Pune. All rights reserved.
+    </p>
+
+  </body>
+</html>

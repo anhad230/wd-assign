@@ -1,0 +1,19 @@
+/* EXTERNAL CSS - style.css */
+
+img {
+    border: 3px solid #003366;
+    border-radius: 8px;
+}
+
+hr {
+    color: #003366;
+}
+
+h2 {
+    color: #003366;
+    letter-spacing: 1px;
+}
+
+b {
+    color: #333333;
+}
